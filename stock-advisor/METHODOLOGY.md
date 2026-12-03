@@ -33,7 +33,21 @@ Name, symbol, tier, CMP, buy range, "don't chase above", conviction (High/Medium
 4. Watchlist changes
 5. Portfolio guidance (tier split above)
 6. Scorecard (all picks vs Nifty; small/micro also vs Nifty Smallcap 250 where possible)
-7. Fridays: MF & Bond corner
+7. **IPO corner (daily)**: every mainboard IPO open now or opening in the next 7 days (SME only if lot size ≤ ₹30k and fundamentals strong)
+8. Fridays: MF & Bond corner
+
+## IPO evaluation checklist
+| Check | Good | Red flag |
+|---|---|---|
+| Issue structure | Mostly fresh issue for growth/debt repayment | 100% OFS (company gets nothing), PE exits at peak |
+| Profit quality | Operating profit; CFO/PAT > 0.7 | Profit from one-offs, tax credits, fair-value gains; negative CFO |
+| Growth | Revenue & PAT growing together (>15%) | Revenue up but PAT flat/falling |
+| Valuation | P/E ≤ listed peer median, or justified by superior ROE/growth | P/E far above peers; post-issue P/E >60x |
+| Balance sheet | Low debt (D/E <1), ROE >15% | High leverage, low ROE |
+| Concentration | Diversified customers/plants | One plant/customer >50% |
+| Demand signals | QIB subscription >10x, quality anchors | Weak QIB demand; GMP ≤0 |
+Verdict: **APPLY (long-term)** / **APPLY (listing only, small)** / **SKIP**. GMP is unofficial — use only as sentiment, never as a reason by itself.
+Money for IPOs comes from the parked liquid-fund cash, 1 retail lot (~₹15k) per IPO max; UPI blocks the money until allotment.
 
 ## Rules
 - Never fabricate numbers; mark unverifiable as "unverified".
