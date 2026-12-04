@@ -1,10 +1,10 @@
 date,symbol,name,price_at_pick,conviction,buy_range,thesis,status
-2026-11-20,HDFCBANK,HDFC Bank,821.80,High,800-835 (no chase >860),Multi-yr low valuation; deposits +18.8%; GNPA 1.11%; CEO overhang cleared. nifty_at_pick=25514.30,"Hold (3-Dec 862, +4.9%; add <=835)"
-2026-11-20,HCLTECH,HCL Technologies,1345.00,Medium,1300-1360 (no chase >1420),Guidance raised; AI rev +78%; record bookings; near 200-DMA. Price=18-Nov close. nifty_at_pick=25514.30,"Accumulate (3-Dec 1378, +2.5%)"
-2026-11-23,POLYCAB,Polycab India,7570.00,Medium,7300-7650 (no chase >7900),"Q2 rev +53%, PAT +43%; FMEG margin 10%; IBC flag cleared 30-Oct. Price=20-Nov close. nifty_at_pick=25349.65","Accumulate (3-Dec 7513, -0.8%)"
+2026-11-20,HDFCBANK,HDFC Bank,821.80,High,800-835 (no chase >860),Multi-yr low valuation; deposits +18.8%; GNPA 1.11%; CEO overhang cleared. nifty_at_pick=25514.30,"Hold (4-Dec 862, +4.9%; add <=835)"
+2026-11-20,HCLTECH,HCL Technologies,1345.00,Medium,1300-1360 (no chase >1420),Guidance raised; AI rev +78%; record bookings; near 200-DMA. Price=18-Nov close. nifty_at_pick=25514.30,"Hold (4-Dec 1439, +7.0%; above 1420)"
+2026-11-23,POLYCAB,Polycab India,7570.00,Medium,7300-7650 (no chase >7900),"Q2 rev +53%, PAT +43%; FMEG margin 10%; IBC flag cleared 30-Oct. Price=20-Nov close. nifty_at_pick=25349.65","Accumulate (4-Dec 7349, -2.9%)"
 2026-11-26,SUNPHARMA,Sun Pharma,,Rejected,,"Screened: adj PAT +1.4%, US generics -8.3%, P/E ~41; fails PEG<2. Revisit if growth recovers or price -15%",Watch
-2026-11-28,DEEPINDS,Deep Industries (Small),618.00,Medium-High,590-630 (no chase >680),P/E 9.3; 3y CFO/PAT 2.1; D/E 0.11; order book 3089cr; FY27 guide +30-35%. Price=27-Nov close. nifty_at_pick=25607.20,"Accumulate (3-Dec 624, +1.0%)"
-2026-11-28,ADROITIND,Adroit Industries (Micro),174.00,Speculative,160-180 (no chase >195),"Forgings, 95% exports; CFO/PAT 1.2; ROCE 21.5%; capacity doubling; IPO Sep-26. Max 4%. Price=27-Nov close. nifty_at_pick=25607.20","Accumulate-spec (3-Dec 173, -0.6%)"
+2026-11-28,DEEPINDS,Deep Industries (Small),618.00,Medium-High,590-630 (no chase >680),P/E 9.3; 3y CFO/PAT 2.1; D/E 0.11; order book 3089cr; FY27 guide +30-35%. Price=27-Nov close. nifty_at_pick=25607.20,"Accumulate (4-Dec 616, -0.3%)"
+2026-11-28,ADROITIND,Adroit Industries (Micro),174.00,Speculative,160-180 (no chase >195),"Forgings, 95% exports; CFO/PAT 1.2; ROCE 21.5%; capacity doubling; IPO Sep-26. Max 4%. Price=27-Nov close. nifty_at_pick=25607.20","Accumulate-spec (4-Dec 173, -0.6%)"
 2026-11-30,NH,Narayana Health,,Screened,,Watch: D/E ~1.2 after debt jump; TTM profit +6%,Watch
 2026-11-30,RAINBOW,Rainbow Childrens,,Screened,,Watch: growth 3y 7% too slow for P/E 44,Watch
 2026-11-30,HSCL,Himadri Speciality,,Screened,,Watch: CFO/PAT 0.57; debt rising,Watch
@@ -26,3 +26,6 @@ date,symbol,name,price_at_pick,conviction,buy_range,thesis,status
 2026-12-03,CAPLIPOINT,Caplin Point Labs,,Screened,,"Watch: debt-free, P/E 22, but growth 17-19% and CFO/PAT 0.67",Watch
 2026-12-03,JBCHEPHARM,JB Chemicals,,Screened,,"Rejected: Q2 PAT halved, P/E 54",Rejected
 2026-12-03,ZENTEC,Zen Technologies,,Screened,,"Rejected: P/E 84, profit TTM -14%, CFO/PAT 0.36",Rejected
+2026-12-04,NEWGEN,Newgen Software (Small),411.00,Medium,395-425 (no chase >460),"QARP: P/E 16.8, ROCE 25%, debt-free, 3y PAT CAGR 22%, CFO/PAT 0.78; -55% from high; SaaS +36%. nifty_at_pick=25698.90",Accumulate (new)
+2026-12-04,PRUDENT,Prudent Corporate Advisory,,Screened,,Watch: quality but PEG ~1.8; buy <=2400,Watch
+2026-12-04,IONEXCHANG,Ion Exchange,,Screened,,Rejected: Q2 loss,Rejected
